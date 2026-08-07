@@ -1,0 +1,8 @@
+id = "flame-vale-theme"
+name = "Flame Vale Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A flame vale theme for Zed."
+repository = "https://github.com/example/flame-vale-theme"
+themes = ["./themes/flame-vale.json"]
